@@ -4,27 +4,34 @@ import com.github.youssfbr.taskmanager.domain.ITaskRepository;
 import com.github.youssfbr.taskmanager.domain.Task;
 import com.github.youssfbr.taskmanager.domain.TaskId;
 
+import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.Optional;
 
 public class TaskRepository implements ITaskRepository {
+    private final Map<TaskId, Task> tasks = new HashMap<>();
+
     @Override
     public Task save(Task task) {
-        return null;
+        tasks.put(task.getId(), task);
+        return task;
     }
 
     @Override
     public List<Task> findAll() {
-        return List.of();
+        return new ArrayList<>(tasks.values());
     }
 
     @Override
     public Optional<Task> findById(TaskId id) {
-        return Optional.empty();
+        return Optional.ofNullable(tasks.get(id));
     }
 
     @Override
-    public void delete(TaskId task) {
+    public void delete(TaskId id) {
+        tasks.remove(id);
 
     }
 }
