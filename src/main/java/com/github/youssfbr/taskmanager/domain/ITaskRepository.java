@@ -7,5 +7,5 @@ public interface ITaskRepository {
     Task save(Task task);
     List<Task> findAll();
     Optional<Task> findById(TaskId id);
-    void delete(TaskId task);
+    void delete(TaskId id);
 }
