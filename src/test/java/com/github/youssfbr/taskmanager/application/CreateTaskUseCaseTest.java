@@ -1,8 +1,6 @@
 package com.github.youssfbr.taskmanager.application;
 
 import com.github.youssfbr.taskmanager.application.input.CreateTaskInput;
-import com.github.youssfbr.taskmanager.infrastructure.repository.TaskRepository;
-import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
