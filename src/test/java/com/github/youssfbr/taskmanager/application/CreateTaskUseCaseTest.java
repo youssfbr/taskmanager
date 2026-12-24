@@ -4,19 +4,24 @@ import com.github.youssfbr.taskmanager.application.input.CreateTaskInput;
 import com.github.youssfbr.taskmanager.infrastructure.repository.TaskRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
 
 import java.util.Optional;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 
+@SpringBootTest
 class CreateTaskUseCaseTest {
+
+    @Autowired
     CreateTaskUseCase useCase;
 
-    @BeforeEach
+    /*@BeforeEach
     void setUp() {
         this.useCase = new CreateTaskUseCase(new TaskRepository());
-    }
+    }*/
 
     @Test
     void shouldCreateTaskSuccessfully() {

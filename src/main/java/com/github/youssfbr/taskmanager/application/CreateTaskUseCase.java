@@ -4,7 +4,9 @@ import com.github.youssfbr.taskmanager.application.input.CreateTaskInput;
 import com.github.youssfbr.taskmanager.application.output.TaskOutput;
 import com.github.youssfbr.taskmanager.domain.Task;
 import com.github.youssfbr.taskmanager.infrastructure.repository.TaskRepository;
+import org.springframework.stereotype.Service;
 
+@Service
 public class CreateTaskUseCase {
 
     private final TaskRepository repository;
